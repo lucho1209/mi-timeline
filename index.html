@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Línea de Tiempo - Transformación Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100%; background: #ffffff; }
+  body {
+    font-family: 'Open Sans', sans-serif;
+    color: #212121;
+    padding: 1.25rem 0.75rem 1.5rem;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; width: 100%; }
+
+  .hdr { text-align: center; margin-bottom: 1.5rem; }
+  .pre {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: #1565c0; margin-bottom: 0.4rem;
+  }
+  .ttl {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px; font-weight: 700;
+    color: #0d1b2a; line-height: 1.35;
+  }
+  .dvdr {
+    width: 36px; height: 3px;
+    background: #1565c0; border-radius: 2px;
+    margin: 0.6rem auto 0;
+  }
+
+  .track { position: relative; padding-left: 1.75rem; }
+  .vline {
+    position: absolute; left: 10px; top: 10px; bottom: 10px;
+    width: 2px; background: #dce8f5;
+  }
+
+  .item { position: relative; margin-bottom: 0.85rem; }
+  .item:last-child { margin-bottom: 0; }
+
+  .dot {
+    position: absolute; left: -1.75rem; top: 14px;
+    width: 16px; height: 16px; border-radius: 50%;
+    background: #fff; border: 2px solid #1565c0;
+    display: flex; align-items: center; justify-content: center;
+    z-index: 1;
+  }
+  .dot-in {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: #1565c0;
+  }
+
+  .card {
+    background: #fff;
+    border: 1px solid #dce8f5;
+    border-radius: 12px;
+    padding: 0.85rem 0.9rem;
+    width: 100%;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+
+  .head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 0.4rem; }
+  .badge {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px; font-weight: 700;
+    letter-spacing: 0.07em; text-transform: uppercase;
+    padding: 2px 9px; border-radius: 20px;
+    background: #e3eaf5; color: #1565c0; white-space: nowrap;
+  }
+  .era {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px; font-weight: 500;
+    color: #5c7ea0; margin-left: auto; white-space: nowrap;
+  }
+  .name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px; font-weight: 700;
+    color: #0d1b2a; margin-bottom: 0.45rem; line-height: 1.35;
+  }
+  .body {
+    font-size: 13px; color: #555; line-height: 1.65;
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="hdr">
+    <p class="pre">Seminario de Transformación Digital</p>
+    <h1 class="ttl">Evolución Histórica de la Transformación Digital</h1>
+    <div class="dvdr"></div>
+  </div>
+
+  <div class="track">
+    <div class="vline"></div>
+
+    <div class="item">
+      <div class="dot"><div class="dot-in"></div></div>
+      <div class="card">
+        <div class="head"><span class="badge">Fase 1</span><span class="era">Años 70 – 90</span></div>
+        <p class="name">La Era de la Automatización</p>
+        <p class="body">Las organizaciones comenzaron a integrar computadoras para tareas administrativas, reemplazando el archivo físico por el procesamiento de datos digitales básicos. Un punto de partida que sentó las bases del mundo digital empresarial.</p>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="dot"><div class="dot-in"></div></div>
+      <div class="card">
+        <div class="head"><span class="badge">Fase 2</span><span class="era">Años 90 – 2000</span></div>
+        <p class="name">Conectividad y Web</p>
+        <p class="body">La llegada de internet marcó una ruptura fundamental, permitiendo que las empresas salieran de sus sistemas cerrados y se conectaran globalmente. Este salto dio paso al comercio electrónico y transformó los modelos de negocio tradicionales.</p>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="dot"><div class="dot-in"></div></div>
+      <div class="card">
+        <div class="head"><span class="badge">Fase 3</span><span class="era">2010 – 2020</span></div>
+        <p class="name">Movilidad y Nube</p>
+        <p class="body">La masificación de los smartphones y la computación en la nube liberaron a la información de las computadoras fijas. Esto permitió el acceso total y el trabajo remoto desde cualquier lugar, transformando la cultura laboral para siempre.</p>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="dot"><div class="dot-in"></div></div>
+      <div class="card">
+        <div class="head"><span class="badge">Fase 4</span><span class="era">Actualidad</span></div>
+        <p class="name">Inteligencia Artificial y Datos</p>
+        <p class="body">La tecnología ha pasado de ser una herramienta de almacenamiento a ser un agente activo. Mediante Big Data e Inteligencia Artificial, los sistemas actuales predicen comportamientos e innovan modelos de negocio de forma autónoma y continua.</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
